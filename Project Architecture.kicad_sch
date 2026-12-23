@@ -238,4 +238,9 @@
 	(text "Two independent 24 V high-side switches with\ncurrent limit, fault signal and voltage readback" (exclude_from_sim no) (at 190.5 203.12 0) (effects (font (size 1.905 1.905)) (justify left top)) (uuid "d42ad7f4-b727-50e8-aab6-023eecc24b00"))
 	(text "STM32G474, 8 MHz crystal, supply monitor and\nwindow watchdog, SWD and UART connectors" (exclude_from_sim no) (at 190.5 152.32 0) (effects (font (size 1.905 1.905)) (justify left top)) (uuid "ef44bf0f-e048-5722-abd6-b6e9a9b2bf52"))
 	(text "24 V input protection, 5 V buck converter,\n3.3 V regulator, power LEDs, supply sensing" (exclude_from_sim no) (at 190.5 101.52 0) (effects (font (size 1.905 1.905)) (justify left top)) (uuid "49f810bd-a431-5e26-bc9b-2ac64d721b95"))
+	(sheet_instances
+		(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
+			(page "3")
+		)
+	)
 )
