@@ -61,5 +61,10 @@
 	(text "SPI port to" (exclude_from_sim no) (at 86.96 132.08 0) (effects (font (size 2 2) (color 85 85 85 1)) (justify right bottom)) (uuid "cfef3a91-0e51-5e0e-b3df-6e46ee64c10b"))
 	(text "Linux host" (exclude_from_sim no) (at 86.96 138.8 0) (effects (font (size 2 2) (color 85 85 85 1)) (justify right bottom)) (uuid "f1522b04-dc6f-55e8-ab29-a9a0f3c000ba"))
 	(text "feed / reset" (exclude_from_sim no) (at 323.84 111.92 0) (effects (font (size 2 2) (color 85 85 85 1)) (justify right bottom)) (uuid "cb9391d0-355c-5175-882b-9f73e73ecf21"))
+	(sheet_instances
+		(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/82da9dbf-ba38-4d08-ba35-a220fa2963b1"
+			(page "2")
+		)
+	)
 	(embedded_fonts no)
 )
