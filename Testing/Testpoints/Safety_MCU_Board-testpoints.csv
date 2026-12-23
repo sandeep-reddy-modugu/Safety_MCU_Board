@@ -1,0 +1,14 @@
+Testpoint Ref.,Net,Net Class,X,Y,Side,Pad Type,Value,Footprint
+TP1,+24V,Power 24V,36.0000,60.0000,top,THRU,+24V,TestPoint_Keystone_5000-5004_Miniature
+TP2,+5V,Power,66.6000,76.0000,top,THRU,+5V,TestPoint_Keystone_5000-5004_Miniature
+TP3,+3V3,Power,86.0000,73.0000,top,THRU,+3V3,TestPoint_Keystone_5000-5004_Miniature
+TP4,GND,GND,31.8000,60.0000,top,THRU,GND,TestPoint_Keystone_5000-5004_Miniature
+TP5,GND,GND,70.0000,13.2000,top,THRU,GND,TestPoint_Keystone_5000-5004_Miniature
+TP6,/Project Architecture/Outputs/OUT_A,Power 24V,14.7000,49.4000,top,THRU,OUT_A,TestPoint_Keystone_5000-5004_Miniature
+TP7,/Project Architecture/Outputs/OUT_B,Power 24V,14.7000,32.9000,top,THRU,OUT_B,TestPoint_Keystone_5000-5004_Miniature
+TP8,SPI_NSS,Default,78.6000,45.8000,top,,SPI_NSS,TestPoint_Pad_D1.5mm
+TP9,SPI_SCK,Default,78.6000,39.1000,top,,SPI_SCK,TestPoint_Pad_D1.5mm
+TP10,SPI_MOSI,Default,78.6000,42.0000,top,,SPI_MOSI,TestPoint_Pad_D1.5mm
+TP11,SPI_MISO,Default,65.2000,42.5000,top,,SPI_MISO,TestPoint_Pad_D1.5mm
+TP12,SAFE_STATE,Default,64.6000,55.0000,top,,SAFE_STATE,TestPoint_Pad_D1.5mm
+TP13,HOST_IRQ,Default,64.6000,52.1000,top,,HOST_IRQ,TestPoint_Pad_D1.5mm

@@ -1,0 +1,154 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"C1","47 uF","CP_Elec_6.3x7.7",43.2000,59.8000,180.0000,top
+"C2","2.2 uF","C_1210_3225Metric_Pad1.33x2.70mm_HandSolder",51.9000,74.4000,180.0000,top
+"C3","100 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",52.3000,71.0000,180.0000,top
+"C4","100 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",57.0000,68.4000,180.0000,top
+"C5","22 uF","C_1210_3225Metric_Pad1.33x2.70mm_HandSolder",65.7000,61.8000,-90.0000,top
+"C6","100 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",68.6000,61.8000,-90.0000,top
+"C7","10 uF","C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",72.6000,72.9500,180.0000,top
+"C8","10 uF","C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",81.4000,72.9500,0.0000,top
+"C9","100 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",81.2000,70.7000,0.0000,top
+"C10","100 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",56.9500,34.6500,-90.0000,top
+"C11","100 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",58.9000,34.6500,-90.0000,top
+"C12","15 pF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",47.2000,33.6000,0.0000,top
+"C13","15 pF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",55.7000,31.8000,180.0000,top
+"C14","10 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",63.0000,47.5000,0.0000,top
+"C15","1 uF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",66.8000,47.5000,0.0000,top
+"C16","100 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",63.0000,45.5000,0.0000,top
+"C17","1 uF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",66.8000,45.5000,0.0000,top
+"C18","100 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",48.1000,36.3500,-90.0000,top
+"C19","100 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",60.8500,35.9500,-90.0000,top
+"C20","100 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",63.0000,49.5000,0.0000,top
+"C21","100 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",50.7500,53.3000,90.0000,top
+"C22","100 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",46.1000,40.4000,180.0000,top
+"C23","10 uF","C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",46.9000,53.2000,180.0000,top
+"C24","100 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",74.1000,29.1000,180.0000,top
+"C25","100 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",55.0000,35.9500,-90.0000,top
+"C26","100 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",31.0000,45.7000,0.0000,top
+"C27","10 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",14.1000,44.0000,-90.0000,top
+"C28","1 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",37.2000,41.3000,0.0000,top
+"C29","100 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",31.0000,29.2000,0.0000,top
+"C30","10 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",14.1000,27.5000,-90.0000,top
+"C31","1 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",37.2000,24.8000,0.0000,top
+"C32","10 uF","C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",65.2000,13.0000,0.0000,top
+"C33","100 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",64.5000,9.0000,90.0000,top
+"C34","100 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",51.4500,14.1000,90.0000,top
+"C35","100 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",56.9500,14.1000,90.0000,top
+"C36","10 uF","C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",43.6000,21.6000,0.0000,top
+"C37","100 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",45.5000,18.1000,0.0000,top
+"C38","100 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",37.0000,21.8000,90.0000,top
+"C39","100 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",75.1000,11.8000,90.0000,top
+"C40","100 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",81.2000,11.8000,90.0000,top
+"C41","100 nF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",87.3000,11.8000,90.0000,top
+"D1","BZT52C12","D_SOD-123",41.9000,64.8000,0.0000,top
+"D2","SMBJ28A","D_SMB",39.0000,76.4000,180.0000,top
+"D3","B160","D_SMA",52.2000,65.7500,180.0000,top
+"D4","Green","LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder",31.8000,64.4000,0.0000,top
+"D5","Green","LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder",62.6000,68.4000,0.0000,top
+"D6","Green","LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder",77.0000,67.4000,0.0000,top
+"D7","B160","D_SMA",18.9500,42.5000,180.0000,top
+"D8","Green","LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder",20.4000,53.4000,180.0000,top
+"D9","BAT54S","SOT-23",33.3000,40.0000,0.0000,top
+"D10","B160","D_SMA",18.9500,26.0000,180.0000,top
+"D11","Green","LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder",20.4000,36.9000,180.0000,top
+"D12","BAT54S","SOT-23",33.3000,23.5000,0.0000,top
+"D13","NUP2105L","SOT-23",32.5000,15.3000,90.0000,top
+"D14","Green","LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder",75.1000,16.7000,90.0000,top
+"D15","Red","LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder",81.2000,16.7000,90.0000,top
+"D16","Yellow","LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder",87.3000,16.7000,90.0000,top
+"F1","2 A slow","Fuse_Littelfuse-NANO2-451_453",28.5000,70.0000,0.0000,top
+"FB1","600 Ohm","L_0603_1608Metric_Pad1.05x0.95mm_HandSolder",66.8000,49.5000,180.0000,top
+"J1","24 V IN","PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal",19.2000,70.0000,180.0000,top
+"J2","SWD","PinHeader_2x05_P1.27mm_Vertical_SMD",16.5000,15.0000,0.0000,top
+"J3","UART","PinHeader_1x03_P2.54mm_Vertical",12.5000,8.6000,0.0000,top
+"J4","OUTPUTS","PhoenixContact_MSTBA_2,5_4-G-5,08_1x04_P5.08mm_Horizontal",10.0000,46.6200,-90.0000,top
+"J5","HOST","IDC-Header_2x05_P2.54mm_Vertical",96.0000,39.4000,180.0000,top
+"J6","SENSOR I2C","JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",66.0000,3.4000,0.0000,top
+"J7","CAN","PhoenixContact_MSTBA_2,5_3-G-5,08_1x03_P5.08mm_Horizontal",30.0000,10.0000,0.0000,top
+"J8","RESET","JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",50.7500,4.5000,0.0000,top
+"JP1","WDT OFF","PinHeader_1x02_P2.54mm_Vertical",72.5000,26.5000,0.0000,top
+"JP2","TERM","PinHeader_1x02_P2.54mm_Vertical",26.5000,20.0000,0.0000,top
+"L1","33 uH","L_Sunlord_SWPA6045S",60.2000,61.8000,0.0000,top
+"Q1","AOD409","TO-252-2",38.5000,70.0000,180.0000,top
+"Q2","2N7002","SOT-23",79.6000,23.0000,0.0000,top
+"R1","22 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",46.4000,64.8000,0.0000,top
+"R2","100 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",56.0000,74.7000,-90.0000,top
+"R3","54.9 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",61.7000,71.9500,180.0000,top
+"R4","10 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",61.7000,74.0000,0.0000,top
+"R5","10 kOhm","R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",36.2000,64.4000,180.0000,top
+"R6","2 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",66.8000,68.4000,180.0000,top
+"R7","1 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",81.2000,67.4000,180.0000,top
+"R8","100 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",60.5500,30.8000,90.0000,top
+"R9","7.5 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",58.6000,30.8000,-90.0000,top
+"R10","10 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",64.4500,30.8000,90.0000,top
+"R11","10 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",62.5000,30.8000,-90.0000,top
+"R12","10 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",46.1000,42.5000,180.0000,top
+"R13","10 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",75.0000,21.2000,0.0000,top
+"R14","10 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",83.8000,23.0000,180.0000,top
+"R15","10 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",82.4000,28.5000,180.0000,top
+"R16","100 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",82.4000,26.4000,0.0000,top
+"R17","100 Ohm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",16.6000,8.6000,180.0000,top
+"R18","100 Ohm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",16.6000,6.0600,180.0000,top
+"R19","10 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",19.0000,49.8000,0.0000,top
+"R20","4.7 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",19.0000,47.7000,0.0000,top
+"R21","4.7 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",31.0000,47.8500,180.0000,top
+"R22","10 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",31.0000,53.7000,180.0000,top
+"R23","4.7 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",31.0000,51.7500,180.0000,top
+"R24","3.3 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",31.0000,49.8000,0.0000,top
+"R25","1.8 kOhm","R_2512_6332Metric_Pad1.40x3.35mm_HandSolder",27.0000,41.7000,0.0000,top
+"R26","10 kOhm","R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",16.2000,53.4000,0.0000,top
+"R27","100 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",33.4000,43.4000,0.0000,top
+"R28","7.5 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",37.2000,43.4000,0.0000,top
+"R29","10 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",19.0000,33.3000,0.0000,top
+"R30","4.7 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",19.0000,31.2000,0.0000,top
+"R31","4.7 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",31.0000,31.3500,180.0000,top
+"R32","10 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",31.0000,37.2000,180.0000,top
+"R33","4.7 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",31.0000,35.2500,180.0000,top
+"R34","1.5 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",31.0000,33.3000,0.0000,top
+"R35","1.8 kOhm","R_2512_6332Metric_Pad1.40x3.35mm_HandSolder",27.0000,25.2000,0.0000,top
+"R36","10 kOhm","R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",16.2000,36.9000,0.0000,top
+"R37","100 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",33.4000,26.9000,0.0000,top
+"R38","7.5 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",37.2000,26.9000,0.0000,top
+"R39","33 Ohm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",83.2000,45.5000,0.0000,top
+"R40","33 Ohm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",83.2000,40.0000,0.0000,top
+"R41","33 Ohm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",83.2000,42.0000,0.0000,top
+"R42","33 Ohm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",68.6000,42.5000,0.0000,top
+"R43","33 Ohm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",68.2000,55.0000,0.0000,top
+"R44","33 Ohm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",68.2000,52.7000,0.0000,top
+"R45","10 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",74.8000,45.8000,0.0000,top
+"R46","10 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",60.6000,55.0000,0.0000,top
+"R47","10 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",60.6000,53.0000,180.0000,top
+"R48","2.2 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",68.5000,9.0000,-90.0000,top
+"R49","2.2 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",66.5000,9.0000,-90.0000,top
+"R50","2.2 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",49.5000,10.0000,-90.0000,top
+"R51","1 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",51.4500,10.0000,-90.0000,top
+"R52","2.2 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",55.0000,10.0000,-90.0000,top
+"R53","1 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",56.9500,10.0000,-90.0000,top
+"R54","120 Ohm","R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",30.2000,20.0000,180.0000,top
+"R55","1 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",77.2000,16.7000,90.0000,top
+"R56","1 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",83.3000,16.7000,90.0000,top
+"R57","1 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",89.4000,16.7000,90.0000,top
+"R58","10 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",77.2000,11.8000,-90.0000,top
+"R59","10 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",83.3000,11.8000,-90.0000,top
+"R60","10 kOhm","R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",89.4000,11.8000,-90.0000,top
+"SW1","FAULT 1","SW_Push_1P1T_XKB_TS-1187A",75.7000,5.0000,90.0000,top
+"SW2","FAULT 2","SW_Push_1P1T_XKB_TS-1187A",81.8000,5.0000,90.0000,top
+"SW3","FAULT 3","SW_Push_1P1T_XKB_TS-1187A",87.9000,5.0000,90.0000,top
+"TP1","+24V","TestPoint_Keystone_5000-5004_Miniature",36.0000,60.0000,0.0000,top
+"TP2","+5V","TestPoint_Keystone_5000-5004_Miniature",66.6000,76.0000,0.0000,top
+"TP3","+3V3","TestPoint_Keystone_5000-5004_Miniature",86.0000,73.0000,0.0000,top
+"TP4","GND","TestPoint_Keystone_5000-5004_Miniature",31.8000,60.0000,0.0000,top
+"TP5","GND","TestPoint_Keystone_5000-5004_Miniature",70.0000,13.2000,0.0000,top
+"TP6","OUT_A","TestPoint_Keystone_5000-5004_Miniature",14.7000,49.4000,0.0000,top
+"TP7","OUT_B","TestPoint_Keystone_5000-5004_Miniature",14.7000,32.9000,0.0000,top
+"U1","LMR16006X","TSOT-23-6_HandSoldering",57.0000,71.0000,180.0000,top
+"U2","TLV75733P","SOT-23-5_HandSoldering",77.0000,72.0000,0.0000,top
+"U3","STM32G474RET6","LQFP-64_10x10mm_P0.5mm",54.5000,44.7500,90.0000,top
+"U4","TPS3850H33","Texas_DRC0010J",78.0000,28.0000,0.0000,top
+"U5","TPS1H100A-Q1","HTSSOP-14-1EP_TI_PWP0014K",25.0000,47.0000,0.0000,top
+"U6","TPS1H100A-Q1","HTSSOP-14-1EP_TI_PWP0014K",25.0000,30.5000,0.0000,top
+"U7","TPD4E05U06","USON-10_2.5x1.0mm_P0.5mm",87.3000,43.2000,180.0000,top
+"U8","TPD4E05U06","USON-10_2.5x1.0mm_P0.5mm",87.3000,49.1000,180.0000,top
+"U9","TCAN1042V-Q1","SOIC-8_3.9x4.9mm_P1.27mm",40.0000,17.5000,180.0000,top
+"U10","TPD4E05U06","USON-10_2.5x1.0mm_P0.5mm",61.4000,10.5000,-90.0000,top
+"Y1","8 MHz","Crystal_SMD_3225-4Pin_3.2x2.5mm_HandSoldering",51.4500,34.8000,90.0000,top

@@ -1,0 +1,9 @@
+Safety_MCU_Board|Safety_MCU_Board.kicad_sch||Safety_MCU_Board|Safety_MCU_Board
+Block Diagram|Block Diagram.kicad_sch||Block Diagram|Safety_MCU_Board-Block Diagram
+Project Architecture|Project Architecture.kicad_sch||Project Architecture|Safety_MCU_Board-Project Architecture
+Host Link|Host Link.kicad_sch||Host Link|Safety_MCU_Board-Project Architecture-Host Link
+MCU|MCU.kicad_sch||MCU|Safety_MCU_Board-Project Architecture-MCU
+Outputs|Outputs.kicad_sch||Outputs|Safety_MCU_Board-Project Architecture-Outputs
+Power|Power.kicad_sch||Power|Safety_MCU_Board-Project Architecture-Power
+Sensors and IO|Sensors and IO.kicad_sch||Sensors and IO|Safety_MCU_Board-Project Architecture-Sensors and IO
+Revision History|Revision History.kicad_sch||Revision History|Safety_MCU_Board-Revision History

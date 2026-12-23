@@ -1,0 +1,102 @@
+** Drc report for Safety_MCU_Board.kicad_pcb **
+** Created on 2026-12-23T20:10:38 **
+
+** Found 23 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    ; warning
+    @(101.0 mm, 60.0 mm): Segment on Edge.Cuts
+    @(113.12 mm, 59.89 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    ; warning
+    @(101.0 mm, 60.0 mm): Segment on Edge.Cuts
+    @(114.87 mm, 61.39 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    ; warning
+    @(101.0 mm, 60.0 mm): Segment on Edge.Cuts
+    @(118.2 mm, 59.89 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    ; warning
+    @(101.0 mm, 60.0 mm): Segment on Edge.Cuts
+    @(119.95 mm, 61.39 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    ; warning
+    @(101.0 mm, 60.0 mm): Segment on Edge.Cuts
+    @(122.85 mm, 72.11 mm): Rectangle of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    ; warning
+    @(199.0 mm, 140.0 mm): Segment on Edge.Cuts
+    @(129.25 mm, 138.61 mm): Segment of J7 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    ; warning
+    @(199.0 mm, 140.0 mm): Segment on Edge.Cuts
+    @(131.0 mm, 140.11 mm): Segment of J7 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    ; warning
+    @(199.0 mm, 140.0 mm): Segment on Edge.Cuts
+    @(134.33 mm, 138.61 mm): Segment of J7 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    ; warning
+    @(199.0 mm, 140.0 mm): Segment on Edge.Cuts
+    @(136.08 mm, 140.11 mm): Segment of J7 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    ; warning
+    @(199.0 mm, 140.0 mm): Segment on Edge.Cuts
+    @(139.41 mm, 138.61 mm): Segment of J7 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    ; warning
+    @(199.0 mm, 140.0 mm): Segment on Edge.Cuts
+    @(141.16 mm, 140.11 mm): Segment of J7 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    ; warning
+    @(199.0 mm, 140.0 mm): Segment on Edge.Cuts
+    @(126.35 mm, 127.89 mm): Rectangle of J7 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    ; warning
+    @(100.0 mm, 139.0 mm): Segment on Edge.Cuts
+    @(99.89 mm, 94.38 mm): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    ; warning
+    @(100.0 mm, 139.0 mm): Segment on Edge.Cuts
+    @(99.89 mm, 99.46 mm): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    ; warning
+    @(100.0 mm, 139.0 mm): Segment on Edge.Cuts
+    @(99.89 mm, 104.54 mm): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    ; warning
+    @(100.0 mm, 139.0 mm): Segment on Edge.Cuts
+    @(99.89 mm, 109.62 mm): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    ; warning
+    @(100.0 mm, 139.0 mm): Segment on Edge.Cuts
+    @(101.39 mm, 92.63 mm): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    ; warning
+    @(100.0 mm, 139.0 mm): Segment on Edge.Cuts
+    @(101.39 mm, 97.71 mm): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    ; warning
+    @(100.0 mm, 139.0 mm): Segment on Edge.Cuts
+    @(101.39 mm, 102.79 mm): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    ; warning
+    @(100.0 mm, 139.0 mm): Segment on Edge.Cuts
+    @(101.39 mm, 107.87 mm): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    ; warning
+    @(100.0 mm, 139.0 mm): Segment on Edge.Cuts
+    @(112.11 mm, 89.73 mm): Rectangle of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    ; warning
+    @(200.0 mm, 61.0 mm): Segment on Edge.Cuts
+    @(199.68 mm, 100.6 mm): Segment of J5 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    ; warning
+    @(200.0 mm, 61.0 mm): Segment on Edge.Cuts
+    @(200.68 mm, 100.1 mm): Segment of J5 on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **
