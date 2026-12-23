@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 830" font-family="Segoe UI, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(40,40)">
+<rect width="900" height="720" rx="9" fill="#f4f7f4" stroke="#1f2933" stroke-width="2.5"/>
+<rect x="90" y="0" width="121.5" height="121.5" rx="4" fill="#d5d9de" stroke="#52606d"/>
+<text x="150.75" y="57.825" font-size="15" font-weight="600" fill="#1f2933" text-anchor="middle">24 V input</text>
+<text x="150.75" y="73.125" font-size="12" font-weight="400" fill="#3e4c59" text-anchor="middle">J1</text>
+<rect x="220.5" y="9" width="211.5" height="207" rx="4" fill="#f6c1b5" stroke="#52606d"/>
+<text x="326.25" y="102.6" font-size="15" font-weight="600" fill="#1f2933" text-anchor="middle">Input protection</text>
+<text x="326.25" y="117.9" font-size="12" font-weight="400" fill="#3e4c59" text-anchor="middle">fuse, reverse polarity,</text>
+<text x="326.25" y="131.85" font-size="12" font-weight="400" fill="#3e4c59" text-anchor="middle">surge, bulk</text>
+<rect x="436.5" y="9" width="184.5" height="207" rx="4" fill="#fbdf9d" stroke="#52606d"/>
+<text x="528.75" y="109.575" font-size="15" font-weight="600" fill="#1f2933" text-anchor="middle">5 V converter</text>
+<text x="528.75" y="124.875" font-size="12" font-weight="400" fill="#3e4c59" text-anchor="middle">U1, L1</text>
+<rect x="625.5" y="9" width="157.5" height="135" rx="4" fill="#fbdf9d" stroke="#52606d"/>
+<text x="704.25" y="73.575" font-size="15" font-weight="600" fill="#1f2933" text-anchor="middle">3.3 V regulator</text>
+<text x="704.25" y="88.875" font-size="12" font-weight="400" fill="#3e4c59" text-anchor="middle">U2</text>
+<rect x="0" y="252" width="121.5" height="234" rx="4" fill="#d5d9de" stroke="#52606d"/>
+<text x="60.75" y="366.075" font-size="15" font-weight="600" fill="#1f2933" text-anchor="middle">Outputs</text>
+<text x="60.75" y="381.375" font-size="12" font-weight="400" fill="#3e4c59" text-anchor="middle">J4</text>
+<rect x="126" y="225" width="216" height="144" rx="4" fill="#f6c1b5" stroke="#52606d"/>
+<text x="234" y="294.075" font-size="15" font-weight="600" fill="#1f2933" text-anchor="middle">Safe output A</text>
+<text x="234" y="309.375" font-size="12" font-weight="400" fill="#3e4c59" text-anchor="middle">U5</text>
+<rect x="126" y="373.5" width="216" height="144" rx="4" fill="#f6c1b5" stroke="#52606d"/>
+<text x="234" y="442.575" font-size="15" font-weight="600" fill="#1f2933" text-anchor="middle">Safe output B</text>
+<text x="234" y="457.875" font-size="12" font-weight="400" fill="#3e4c59" text-anchor="middle">U6</text>
+<rect x="387" y="229.5" width="207" height="175.5" rx="4" fill="#b9d3f5" stroke="#52606d"/>
+<text x="490.5" y="314.325" font-size="15" font-weight="600" fill="#1f2933" text-anchor="middle">Safety MCU</text>
+<text x="490.5" y="329.625" font-size="12" font-weight="400" fill="#3e4c59" text-anchor="middle">U3 and its capacitors</text>
+<rect x="405" y="409.5" width="94.5" height="67.5" rx="4" fill="#b9d3f5" stroke="#52606d"/>
+<text x="452.25" y="440.325" font-size="15" font-weight="600" fill="#1f2933" text-anchor="middle">Crystal</text>
+<text x="452.25" y="455.625" font-size="12" font-weight="400" fill="#3e4c59" text-anchor="middle">Y1</text>
+<rect x="504" y="409.5" width="108" height="67.5" rx="4" fill="#d3c6f0" stroke="#52606d"/>
+<text x="558" y="431.775" font-size="15" font-weight="600" fill="#1f2933" text-anchor="middle">Rail</text>
+<text x="558" y="448.875" font-size="15" font-weight="600" fill="#1f2933" text-anchor="middle">sensing</text>
+<text x="558" y="464.175" font-size="12" font-weight="400" fill="#3e4c59" text-anchor="middle">dividers</text>
+<rect x="634.5" y="229.5" width="162" height="184.5" rx="4" fill="#b5e3dc" stroke="#52606d"/>
+<text x="715.5" y="311.85" font-size="15" font-weight="600" fill="#1f2933" text-anchor="middle">Pi link parts</text>
+<text x="715.5" y="327.15" font-size="12" font-weight="400" fill="#3e4c59" text-anchor="middle">resistors, ESD,</text>
+<text x="715.5" y="341.1" font-size="12" font-weight="400" fill="#3e4c59" text-anchor="middle">test points</text>
+<rect x="805.5" y="220.5" width="94.5" height="198" rx="4" fill="#d5d9de" stroke="#52606d"/>
+<text x="852.75" y="316.575" font-size="15" font-weight="600" fill="#1f2933" text-anchor="middle">Pi</text>
+<text x="852.75" y="331.875" font-size="12" font-weight="400" fill="#3e4c59" text-anchor="middle">J5</text>
+<rect x="634.5" y="423" width="162" height="112.5" rx="4" fill="#fbdf9d" stroke="#52606d"/>
+<text x="715.5" y="467.775" font-size="15" font-weight="600" fill="#1f2933" text-anchor="middle">Watchdog and</text>
+<text x="715.5" y="484.875" font-size="15" font-weight="600" fill="#1f2933" text-anchor="middle">reset</text>
+<text x="715.5" y="500.175" font-size="12" font-weight="400" fill="#3e4c59" text-anchor="middle">U4, jumper</text>
+<rect x="90" y="540" width="121.5" height="171" rx="4" fill="#e6d5c3" stroke="#52606d"/>
+<text x="150.75" y="622.575" font-size="15" font-weight="600" fill="#1f2933" text-anchor="middle">Debug</text>
+<text x="150.75" y="637.875" font-size="12" font-weight="400" fill="#3e4c59" text-anchor="middle">SWD, UART</text>
+<rect x="220.5" y="526.5" width="202.5" height="193.5" rx="4" fill="#b5e3dc" stroke="#52606d"/>
+<text x="321.75" y="620.325" font-size="15" font-weight="600" fill="#1f2933" text-anchor="middle">CAN bus</text>
+<text x="321.75" y="635.625" font-size="12" font-weight="400" fill="#3e4c59" text-anchor="middle">U9, J7</text>
+<rect x="427.5" y="549" width="126" height="171" rx="4" fill="#c8e6b8" stroke="#52606d"/>
+<text x="490.5" y="631.575" font-size="15" font-weight="600" fill="#1f2933" text-anchor="middle">Reset input</text>
+<text x="490.5" y="646.875" font-size="12" font-weight="400" fill="#3e4c59" text-anchor="middle">J8</text>
+<rect x="558" y="549" width="90" height="171" rx="4" fill="#c8e6b8" stroke="#52606d"/>
+<text x="603" y="623.025" font-size="15" font-weight="600" fill="#1f2933" text-anchor="middle">Distance</text>
+<text x="603" y="640.125" font-size="15" font-weight="600" fill="#1f2933" text-anchor="middle">sensor</text>
+<text x="603" y="655.425" font-size="12" font-weight="400" fill="#3e4c59" text-anchor="middle">J6</text>
+<rect x="652.5" y="540" width="166.5" height="171" rx="4" fill="#efc9e0" stroke="#52606d"/>
+<text x="735.75" y="622.575" font-size="15" font-weight="600" fill="#1f2933" text-anchor="middle">Buttons and LEDs</text>
+<text x="735.75" y="637.875" font-size="12" font-weight="400" fill="#3e4c59" text-anchor="middle">SW1-SW3</text>
+<circle cx="45" cy="45" r="36" fill="none" stroke="#9aa5b1" stroke-dasharray="4 3"/><circle cx="45" cy="45" r="14.4" fill="#fff" stroke="#1f2933"/>
+<circle cx="855" cy="45" r="36" fill="none" stroke="#9aa5b1" stroke-dasharray="4 3"/><circle cx="855" cy="45" r="14.4" fill="#fff" stroke="#1f2933"/>
+<circle cx="45" cy="675" r="36" fill="none" stroke="#9aa5b1" stroke-dasharray="4 3"/><circle cx="45" cy="675" r="14.4" fill="#fff" stroke="#1f2933"/>
+<circle cx="855" cy="675" r="36" fill="none" stroke="#9aa5b1" stroke-dasharray="4 3"/><circle cx="855" cy="675" r="14.4" fill="#fff" stroke="#1f2933"/>
+</g>
+<text x="490" y="26" font-size="15" text-anchor="middle" fill="#3e4c59">100 mm</text>
+<text transform="translate(24,400) rotate(-90)" font-size="15" text-anchor="middle" fill="#3e4c59">80 mm</text>
+<text x="40" y="794" font-size="14" fill="#3e4c59">Top view. All parts are on the top side. Dashed circles are kept free for the M3 screws.</text></svg>

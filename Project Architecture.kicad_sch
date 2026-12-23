@@ -1,0 +1,241 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "07236397-3ba4-47af-9809-3faac3a2aa49")
+	(paper "A3")
+	(title_block
+		(title "Project Architecture")
+		(date "2026-12-23")
+		(rev "${REVISION}")
+		(company "${COMPANY}")
+	)
+	(lib_symbols)
+	(text_box "[${#}] ${TITLE}"
+		(exclude_from_sim no)
+		(at 144.78 21.59 0)
+		(size 130.81 12.7)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 8 8)
+				(thickness 1.2)
+				(bold yes)
+				(color 162 22 34 1)
+			)
+		)
+		(uuid "f4789478-c68e-4cee-9edd-5d11b744f94d")
+	)
+	(sheet
+		(at 190.5 76.2)
+		(size 36.83 20.32)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 128 255 128 0.5000)
+		)
+		(uuid "f06537ee-772d-44d3-8c50-e0ba41038c9c")
+		(property "Sheetname" "Power"
+			(at 190.5 75.1709 0)
+			(effects
+				(font
+					(size 1.905 1.905)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 190.5 97.1046 0)
+			(effects
+				(font
+					(face "Arial")
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Safety_MCU_Board"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 190.5 127)
+		(size 36.83 20.32)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 128 255 128 0.5000)
+		)
+		(uuid "e744f3ce-03a6-44a6-8792-1447ef232b9a")
+		(property "Sheetname" "MCU"
+			(at 190.5 125.971 0)
+			(effects
+				(font
+					(size 1.905 1.905)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 190.5 147.905 0)
+			(effects
+				(font
+					(face "Arial")
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Safety_MCU_Board"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 190.5 177.8)
+		(size 36.83 20.32)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 128 255 128 0.5000)
+		)
+		(uuid "3b0a6f52-6c0e-4d5b-9a53-7f3f0c1d9e21")
+		(property "Sheetname" "Outputs"
+			(at 190.5 176.771 0)
+			(effects
+				(font
+					(size 1.905 1.905)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Outputs.kicad_sch"
+			(at 190.5 198.705 0)
+			(effects
+				(font
+					(face "Arial")
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Safety_MCU_Board"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 266.7 76.2)
+		(size 36.83 20.32)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 128 255 128 0.5000)
+		)
+		(uuid "5d1c7a90-2f4e-4b7c-8a16-0c9e4b7d2a31")
+		(property "Sheetname" "Host Link"
+			(at 266.7 75.171 0)
+			(effects
+				(font
+					(size 1.905 1.905)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Host Link.kicad_sch"
+			(at 266.7 97.105 0)
+			(effects
+				(font
+					(face "Arial")
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Safety_MCU_Board"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
+					(page "7")
+				)
+			)
+		)
+	)
+	(text "SPI connector to the Raspberry Pi\nwith ESD protection" (exclude_from_sim no) (at 266.7 101.52 0) (effects (font (size 1.905 1.905)) (justify left top)) (uuid "5d1c7a90-2f4e-4b7c-8a16-0c9e4b7d2a3f"))
+	(sheet
+		(at 266.7 127)
+		(size 36.83 20.32)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 128 255 128 0.5000)
+		)
+		(uuid "91e2b6c4-7d35-4f08-b1a9-6e0f3c5d8b72")
+		(property "Sheetname" "Sensors and IO"
+			(at 266.7 125.971 0)
+			(effects
+				(font
+					(size 1.905 1.905)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Sensors and IO.kicad_sch"
+			(at 266.7 147.905 0)
+			(effects
+				(font
+					(face "Arial")
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Safety_MCU_Board"
+				(path "/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e"
+					(page "8")
+				)
+			)
+		)
+	)
+	(text "Distance sensor, CAN bus, reset input,\nfault buttons and status LEDs" (exclude_from_sim no) (at 266.7 152.32 0) (effects (font (size 1.905 1.905)) (justify left top)) (uuid "91e2b6c4-7d35-4f08-b1a9-6e0f3c5d8b7f"))
+	(text "Two independent 24 V high-side switches with\ncurrent limit, fault signal and voltage readback" (exclude_from_sim no) (at 190.5 203.12 0) (effects (font (size 1.905 1.905)) (justify left top)) (uuid "d42ad7f4-b727-50e8-aab6-023eecc24b00"))
+	(text "STM32G474, 8 MHz crystal, supply monitor and\nwindow watchdog, SWD and UART connectors" (exclude_from_sim no) (at 190.5 152.32 0) (effects (font (size 1.905 1.905)) (justify left top)) (uuid "ef44bf0f-e048-5722-abd6-b6e9a9b2bf52"))
+	(text "24 V input protection, 5 V buck converter,\n3.3 V regulator, power LEDs, supply sensing" (exclude_from_sim no) (at 190.5 101.52 0) (effects (font (size 1.905 1.905)) (justify left top)) (uuid "49f810bd-a431-5e26-bc9b-2ac64d721b95"))
+)

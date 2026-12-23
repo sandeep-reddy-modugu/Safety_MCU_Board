@@ -1,0 +1,27 @@
+name: Checks
+
+on:
+  push:
+    branches: [main, dev]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  erc:
+    name: Electrical rules check
+    runs-on: ubuntu-latest
+    container:
+      image: kicad/kicad:10.0
+      options: --user root
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run ERC
+        run: kicad-cli sch erc --severity-error --exit-code-violations --output erc.rpt Safety_MCU_Board.kicad_sch
+      - name: Keep the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: erc-report
+          path: erc.rpt

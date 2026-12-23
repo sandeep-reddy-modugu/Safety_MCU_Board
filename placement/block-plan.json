@@ -1,0 +1,672 @@
+{
+  "title": "Safety_MCU_Board block plan",
+  "outline": "board",
+  "holes": [
+    {
+      "circle": {
+        "center": [
+          105,
+          65
+        ],
+        "diameter": 3.2
+      }
+    },
+    {
+      "circle": {
+        "center": [
+          195,
+          65
+        ],
+        "diameter": 3.2
+      }
+    },
+    {
+      "circle": {
+        "center": [
+          105,
+          135
+        ],
+        "diameter": 3.2
+      }
+    },
+    {
+      "circle": {
+        "center": [
+          195,
+          135
+        ],
+        "diameter": 3.2
+      }
+    }
+  ],
+  "keepouts": [
+    {
+      "name": "M3 screw area",
+      "sides": [
+        "top",
+        "bottom"
+      ],
+      "circle": {
+        "center": [
+          105,
+          65
+        ],
+        "diameter": 8
+      }
+    },
+    {
+      "name": "M3 screw area",
+      "sides": [
+        "top",
+        "bottom"
+      ],
+      "circle": {
+        "center": [
+          195,
+          65
+        ],
+        "diameter": 8
+      }
+    },
+    {
+      "name": "M3 screw area",
+      "sides": [
+        "top",
+        "bottom"
+      ],
+      "circle": {
+        "center": [
+          105,
+          135
+        ],
+        "diameter": 8
+      }
+    },
+    {
+      "name": "M3 screw area",
+      "sides": [
+        "top",
+        "bottom"
+      ],
+      "circle": {
+        "center": [
+          195,
+          135
+        ],
+        "diameter": 8
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "pin",
+      "name": "24 V input",
+      "detail": "J1",
+      "side": "top",
+      "kind": "connector",
+      "refs": [
+        "J1"
+      ],
+      "rect": {
+        "center": [
+          116.75,
+          66.75
+        ],
+        "size": [
+          13.5,
+          13.5
+        ],
+        "angle": 0
+      }
+    },
+    {
+      "id": "prot",
+      "name": "Input protection",
+      "detail": "fuse, reverse polarity, surge, bulk",
+      "side": "top",
+      "kind": "power",
+      "refs": [
+        "F1",
+        "Q1",
+        "D1",
+        "D2",
+        "R1",
+        "C1",
+        "D4",
+        "R5",
+        "TP1",
+        "TP4"
+      ],
+      "rect": {
+        "center": [
+          136.25,
+          72.5
+        ],
+        "size": [
+          23.5,
+          23
+        ],
+        "angle": 0
+      }
+    },
+    {
+      "id": "buck",
+      "name": "5 V converter",
+      "detail": "U1, L1",
+      "side": "top",
+      "kind": "supply",
+      "refs": [
+        "U1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "D3",
+        "L1",
+        "R2",
+        "R3",
+        "R4",
+        "D5",
+        "R6",
+        "TP2"
+      ],
+      "rect": {
+        "center": [
+          158.75,
+          72.5
+        ],
+        "size": [
+          20.5,
+          23
+        ],
+        "angle": 0
+      }
+    },
+    {
+      "id": "ldo",
+      "name": "3.3 V regulator",
+      "detail": "U2",
+      "side": "top",
+      "kind": "supply",
+      "refs": [
+        "U2",
+        "C7",
+        "C8",
+        "C9",
+        "D6",
+        "R7",
+        "TP3"
+      ],
+      "rect": {
+        "center": [
+          178.25,
+          68.5
+        ],
+        "size": [
+          17.5,
+          15
+        ],
+        "angle": 0
+      }
+    },
+    {
+      "id": "jout",
+      "name": "Output terminals",
+      "detail": "J4",
+      "side": "top",
+      "kind": "connector",
+      "refs": [
+        "J4"
+      ],
+      "rect": {
+        "center": [
+          106.75,
+          101.0
+        ],
+        "size": [
+          13.5,
+          26
+        ],
+        "angle": 0
+      }
+    },
+    {
+      "id": "outa",
+      "name": "Safe output A",
+      "detail": "U5",
+      "side": "top",
+      "kind": "power",
+      "refs": [
+        "U5",
+        "R19",
+        "R20",
+        "R21",
+        "R22",
+        "R23",
+        "R24",
+        "R25",
+        "R26",
+        "R27",
+        "R28",
+        "C26",
+        "C27",
+        "C28",
+        "D7",
+        "D8",
+        "D9",
+        "TP6"
+      ],
+      "rect": {
+        "center": [
+          126.0,
+          93.0
+        ],
+        "size": [
+          24,
+          16
+        ],
+        "angle": 0
+      }
+    },
+    {
+      "id": "outb",
+      "name": "Safe output B",
+      "detail": "U6",
+      "side": "top",
+      "kind": "power",
+      "refs": [
+        "U6",
+        "R29",
+        "R30",
+        "R31",
+        "R32",
+        "R33",
+        "R34",
+        "R35",
+        "R36",
+        "R37",
+        "R38",
+        "C29",
+        "C30",
+        "C31",
+        "D10",
+        "D11",
+        "D12",
+        "TP7"
+      ],
+      "rect": {
+        "center": [
+          126.0,
+          109.5
+        ],
+        "size": [
+          24,
+          16.0
+        ],
+        "angle": 0
+      }
+    },
+    {
+      "id": "mcu",
+      "name": "Safety MCU",
+      "detail": "U3 and its capacitors",
+      "side": "top",
+      "kind": "mcu",
+      "refs": [
+        "U3",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C19",
+        "C20",
+        "C21",
+        "C22",
+        "C23",
+        "C25",
+        "FB1",
+        "R12",
+        "R42",
+        "R43",
+        "R44",
+        "R46",
+        "R47",
+        "TP11",
+        "TP12",
+        "TP13"
+      ],
+      "rect": {
+        "center": [
+          154.5,
+          95.25
+        ],
+        "size": [
+          23,
+          19.5
+        ],
+        "angle": 0
+      }
+    },
+    {
+      "id": "xtal",
+      "name": "Crystal",
+      "detail": "Y1",
+      "side": "top",
+      "kind": "mcu",
+      "refs": [
+        "Y1",
+        "C12",
+        "C13"
+      ],
+      "rect": {
+        "center": [
+          150.25,
+          109.25
+        ],
+        "size": [
+          10.5,
+          7.5
+        ],
+        "angle": 0
+      }
+    },
+    {
+      "id": "sense",
+      "name": "24 V / 5 V sensing",
+      "detail": "dividers",
+      "side": "top",
+      "kind": "analog",
+      "refs": [
+        "R8",
+        "R9",
+        "R10",
+        "R11",
+        "C10",
+        "C11"
+      ],
+      "rect": {
+        "center": [
+          162.0,
+          109.25
+        ],
+        "size": [
+          12,
+          7.5
+        ],
+        "angle": 0
+      }
+    },
+    {
+      "id": "link",
+      "name": "Pi link parts",
+      "detail": "resistors, ESD, test points",
+      "side": "top",
+      "kind": "comms",
+      "refs": [
+        "R39",
+        "R40",
+        "R41",
+        "R45",
+        "U7",
+        "U8",
+        "TP8",
+        "TP9",
+        "TP10"
+      ],
+      "rect": {
+        "center": [
+          179.5,
+          95.75
+        ],
+        "size": [
+          18.0,
+          20.5
+        ],
+        "angle": 0
+      }
+    },
+    {
+      "id": "jpi",
+      "name": "Pi connector",
+      "detail": "J5",
+      "side": "top",
+      "kind": "connector",
+      "refs": [
+        "J5"
+      ],
+      "rect": {
+        "center": [
+          194.75,
+          95.5
+        ],
+        "size": [
+          10.5,
+          22.0
+        ],
+        "angle": 0
+      }
+    },
+    {
+      "id": "wdt",
+      "name": "Watchdog and reset",
+      "detail": "U4, jumper",
+      "side": "top",
+      "kind": "supply",
+      "refs": [
+        "U4",
+        "C24",
+        "JP1",
+        "Q2",
+        "R13",
+        "R14",
+        "R15",
+        "R16"
+      ],
+      "rect": {
+        "center": [
+          179.5,
+          113.25
+        ],
+        "size": [
+          18.0,
+          12.5
+        ],
+        "angle": 0
+      }
+    },
+    {
+      "id": "dbg",
+      "name": "Debug",
+      "detail": "SWD, UART",
+      "side": "top",
+      "kind": "debug",
+      "refs": [
+        "J2",
+        "J3",
+        "R17",
+        "R18"
+      ],
+      "rect": {
+        "center": [
+          116.75,
+          129.5
+        ],
+        "size": [
+          13.5,
+          19
+        ],
+        "angle": 0
+      }
+    },
+    {
+      "id": "can",
+      "name": "CAN bus",
+      "detail": "U9, J7",
+      "side": "top",
+      "kind": "comms",
+      "refs": [
+        "U9",
+        "J7",
+        "C36",
+        "C37",
+        "C38",
+        "R54",
+        "JP2",
+        "D13"
+      ],
+      "rect": {
+        "center": [
+          135.75,
+          129.25
+        ],
+        "size": [
+          22.5,
+          21.5
+        ],
+        "angle": 0
+      }
+    },
+    {
+      "id": "rst",
+      "name": "Reset button input",
+      "detail": "J8",
+      "side": "top",
+      "kind": "sensor",
+      "refs": [
+        "J8",
+        "R50",
+        "R51",
+        "R52",
+        "R53",
+        "C34",
+        "C35"
+      ],
+      "rect": {
+        "center": [
+          154.5,
+          130.5
+        ],
+        "size": [
+          14.0,
+          19
+        ],
+        "angle": 0
+      }
+    },
+    {
+      "id": "tof",
+      "name": "Distance sensor",
+      "detail": "J6",
+      "side": "top",
+      "kind": "sensor",
+      "refs": [
+        "J6",
+        "R48",
+        "R49",
+        "C32",
+        "C33",
+        "U10",
+        "TP5"
+      ],
+      "rect": {
+        "center": [
+          167.0,
+          130.5
+        ],
+        "size": [
+          10,
+          19
+        ],
+        "angle": 0
+      }
+    },
+    {
+      "id": "ui",
+      "name": "Buttons and LEDs",
+      "detail": "SW1-SW3",
+      "side": "top",
+      "kind": "other",
+      "refs": [
+        "SW1",
+        "SW2",
+        "SW3",
+        "R55",
+        "R56",
+        "R57",
+        "R58",
+        "R59",
+        "R60",
+        "C39",
+        "C40",
+        "C41",
+        "D14",
+        "D15",
+        "D16"
+      ],
+      "rect": {
+        "center": [
+          181.75,
+          129.5
+        ],
+        "size": [
+          18.5,
+          19
+        ],
+        "angle": 0
+      }
+    }
+  ],
+  "links": [
+    {
+      "from": "prot",
+      "to": "outa",
+      "label": "24 V ~15 mm",
+      "kind": "power"
+    },
+    {
+      "from": "prot",
+      "to": "buck",
+      "label": "24 V ~10 mm",
+      "kind": "power"
+    },
+    {
+      "from": "buck",
+      "to": "ldo",
+      "label": "5 V ~15 mm",
+      "kind": "power"
+    },
+    {
+      "from": "outb",
+      "to": "jout",
+      "label": "OUT_B ~12 mm",
+      "kind": "power"
+    },
+    {
+      "from": "xtal",
+      "to": "mcu",
+      "label": "clock ~6 mm",
+      "kind": "signal"
+    },
+    {
+      "from": "mcu",
+      "to": "link",
+      "label": "SPI ~35 mm to J5",
+      "kind": "signal"
+    },
+    {
+      "from": "link",
+      "to": "jpi",
+      "label": "",
+      "kind": "signal"
+    }
+  ],
+  "notes": [
+    "**Power flows left to right along the top**, away from the crystal and the measurement inputs.",
+    "**The MCU is turned so its SPI pins face the Pi connector**, with the outputs on the opposite edge.",
+    "Trade-off: the output control and readback lines cross about 30 to 40 mm. They are slow signals.",
+    "Mounting holes: M3, not connected to the circuit.",
+    "Changed at placement: the Pi link parts at the driving end (R42-44, R46, R47, TP11-13) moved next to the MCU."
+  ]
+}

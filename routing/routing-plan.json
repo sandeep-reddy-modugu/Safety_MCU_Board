@@ -1,0 +1,491 @@
+{
+  "version": 1,
+  "source": "netlist",
+  "schematic": "Safety_MCU_Board.kicad_sch",
+  "nets": {
+    "+5V": {
+      "priority": 2,
+      "inner": false,
+      "roles": [
+        "led",
+        "power",
+        "testpoint"
+      ],
+      "why": "L1: inductor (a power path); U2.IN: power_in; U9.VCC: power_in"
+    },
+    "/Project Architecture/Host Link/PI_IRQ": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "/Project Architecture/Host Link/PI_MISO": {
+      "priority": 3,
+      "inner": false,
+      "roles": [],
+      "why": "bus of 4 with /Project Architecture/Host Link/PI_MOSI; no pin says more: a signal"
+    },
+    "/Project Architecture/Host Link/PI_MOSI": {
+      "priority": 3,
+      "inner": false,
+      "roles": [],
+      "why": "bus of 4 with /Project Architecture/Host Link/PI_MISO; no pin says more: a signal"
+    },
+    "/Project Architecture/Host Link/PI_NSS": {
+      "priority": 3,
+      "inner": false,
+      "roles": [],
+      "why": "bus of 4 with /Project Architecture/Host Link/PI_MISO; no pin says more: a signal"
+    },
+    "/Project Architecture/Host Link/PI_SAFE_STATE": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "/Project Architecture/Host Link/PI_SCK": {
+      "priority": 3,
+      "inner": false,
+      "roles": [
+        "pwm"
+      ],
+      "why": "name: pwm"
+    },
+    "/Project Architecture/MCU/BOOT0": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "/Project Architecture/MCU/NRST": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "/Project Architecture/MCU/SWCLK": {
+      "priority": 1,
+      "inner": false,
+      "roles": [
+        "debug"
+      ],
+      "why": "set by hand"
+    },
+    "/Project Architecture/MCU/SWDIO": {
+      "priority": 1,
+      "inner": false,
+      "roles": [
+        "debug"
+      ],
+      "why": "set by hand"
+    },
+    "/Project Architecture/MCU/SWO": {
+      "priority": 1,
+      "inner": false,
+      "roles": [
+        "debug"
+      ],
+      "why": "set by hand"
+    },
+    "/Project Architecture/MCU/UART_RX": {
+      "priority": 0,
+      "inner": false,
+      "roles": [
+        "debug"
+      ],
+      "why": "name: debug"
+    },
+    "/Project Architecture/MCU/UART_TX": {
+      "priority": 0,
+      "inner": false,
+      "roles": [
+        "debug"
+      ],
+      "why": "name: debug"
+    },
+    "/Project Architecture/MCU/WDT_FEED": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "/Project Architecture/Power/+24V_F": {
+      "priority": 2,
+      "inner": false,
+      "roles": [
+        "power"
+      ],
+      "why": "name: power"
+    },
+    "/Project Architecture/Power/+24V_IN": {
+      "priority": 2,
+      "inner": false,
+      "roles": [
+        "power"
+      ],
+      "why": "name: power"
+    },
+    "/Project Architecture/Power/SW_5V": {
+      "priority": 3,
+      "inner": false,
+      "roles": [
+        "power",
+        "switch"
+      ],
+      "why": "U1.SW: switch pin; L1: inductor (a power path); net class Power"
+    },
+    "/Project Architecture/Sensors and IO/NC_IN": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "/Project Architecture/Sensors and IO/NO_IN": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "BTN_FAULT1": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "BTN_FAULT2": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "BTN_FAULT3": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "CAN_RX": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "CAN_TX": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "HOST_IRQ": {
+      "priority": 1,
+      "inner": false,
+      "roles": [
+        "testpoint"
+      ],
+      "why": "set by hand"
+    },
+    "I2C_SCL": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "I2C_SDA": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "LED_COMM": {
+      "priority": 0,
+      "inner": false,
+      "roles": [
+        "debug",
+        "led"
+      ],
+      "why": "R57 to an LED; name: debug"
+    },
+    "LED_FAULT": {
+      "priority": 0,
+      "inner": false,
+      "roles": [
+        "debug",
+        "led"
+      ],
+      "why": "R56 to an LED; name: debug"
+    },
+    "LED_RUN": {
+      "priority": 0,
+      "inner": false,
+      "roles": [
+        "debug",
+        "led"
+      ],
+      "why": "R55 to an LED; name: debug"
+    },
+    "Net-(D4-A)": {
+      "priority": 0,
+      "inner": false,
+      "roles": [
+        "led"
+      ],
+      "why": "D4: LED"
+    },
+    "Net-(D5-A)": {
+      "priority": 0,
+      "inner": false,
+      "roles": [
+        "led"
+      ],
+      "why": "D5: LED"
+    },
+    "Net-(D6-A)": {
+      "priority": 0,
+      "inner": false,
+      "roles": [
+        "led"
+      ],
+      "why": "D6: LED"
+    },
+    "Net-(D8-A)": {
+      "priority": 0,
+      "inner": false,
+      "roles": [
+        "led"
+      ],
+      "why": "D8: LED"
+    },
+    "Net-(D11-A)": {
+      "priority": 0,
+      "inner": false,
+      "roles": [
+        "led"
+      ],
+      "why": "D11: LED"
+    },
+    "Net-(D14-A)": {
+      "priority": 0,
+      "inner": false,
+      "roles": [
+        "led"
+      ],
+      "why": "D14: LED"
+    },
+    "Net-(D15-A)": {
+      "priority": 0,
+      "inner": false,
+      "roles": [
+        "led"
+      ],
+      "why": "D15: LED"
+    },
+    "Net-(D16-A)": {
+      "priority": 0,
+      "inner": false,
+      "roles": [
+        "led"
+      ],
+      "why": "D16: LED"
+    },
+    "Net-(J3-Pin_1)": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "Net-(J3-Pin_2)": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "Net-(JP1-B)": {
+      "priority": 1,
+      "inner": false,
+      "roles": [
+        "gate"
+      ],
+      "why": "set by hand"
+    },
+    "Net-(Q2-D)": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "Net-(U5-CL)": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "Net-(U5-DIAG_EN)": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "Net-(U5-IN)": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "Net-(U5-~{ST})": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "Net-(U6-CL)": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "Net-(U6-DIAG_EN)": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "Net-(U6-IN)": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "Net-(U6-~{ST})": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "OUT_A_DIAG": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "OUT_A_EN": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "OUT_A_SENSE": {
+      "priority": 2,
+      "inner": false,
+      "roles": [
+        "analog"
+      ],
+      "why": "name: analog"
+    },
+    "OUT_B_DIAG": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "OUT_B_EN": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "OUT_B_SENSE": {
+      "priority": 2,
+      "inner": false,
+      "roles": [
+        "analog"
+      ],
+      "why": "name: analog"
+    },
+    "RESET_NC": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "RESET_NO": {
+      "priority": 1,
+      "inner": false,
+      "roles": [],
+      "why": "no pin says more: a signal"
+    },
+    "SAFE_STATE": {
+      "priority": 1,
+      "inner": false,
+      "roles": [
+        "testpoint"
+      ],
+      "why": "set by hand"
+    },
+    "SPI_MISO": {
+      "priority": 3,
+      "inner": false,
+      "roles": [
+        "testpoint"
+      ],
+      "why": "set by hand"
+    },
+    "SPI_MOSI": {
+      "priority": 3,
+      "inner": false,
+      "roles": [
+        "testpoint"
+      ],
+      "why": "set by hand"
+    },
+    "SPI_NSS": {
+      "priority": 2,
+      "inner": false,
+      "roles": [
+        "testpoint"
+      ],
+      "why": "set by hand"
+    },
+    "SPI_SCK": {
+      "priority": 3,
+      "inner": false,
+      "roles": [
+        "pwm",
+        "testpoint"
+      ],
+      "why": "name: pwm; TP9: test point"
+    },
+    "VSENSE_5V": {
+      "priority": 2,
+      "inner": false,
+      "roles": [
+        "analog"
+      ],
+      "why": "name: analog"
+    },
+    "VSENSE_24V": {
+      "priority": 2,
+      "inner": false,
+      "roles": [
+        "analog"
+      ],
+      "why": "name: analog"
+    }
+  },
+  "buses": [
+    [
+      "/Project Architecture/Host Link/PI_MISO",
+      "/Project Architecture/Host Link/PI_MOSI",
+      "/Project Architecture/Host Link/PI_NSS",
+      "/Project Architecture/Host Link/PI_SCK"
+    ],
+    [
+      "/Project Architecture/MCU/SWCLK",
+      "/Project Architecture/MCU/SWDIO",
+      "/Project Architecture/MCU/SWO"
+    ]
+  ],
+  "loops": [],
+  "inner_layers": [
+    "L3 (PWR)"
+  ]
+}

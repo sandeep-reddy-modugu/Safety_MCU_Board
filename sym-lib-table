@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Safety_MCU_Board") (type "KiCad") (uri "${KIPRJMOD}/lib/Safety_MCU_Board.kicad_sym") (options "") (descr "Parts missing from the KiCad libraries"))
+)
